@@ -49,3 +49,26 @@ Customers related methods:
 * GET `/customers/{customerId}/orders`
   * return paginated list of all customer's orders
   * query params: page, size (required)
+* POST `/orders`
+  * create new order
+  * entity structure:
+```
+{
+    "townFrom": "Praha",
+    "townTo": "Brno",
+    "customer": {
+        "id": 1
+    },
+    "product": "EXTREME",
+    "townFrom": "Praha",
+    "pickup": "2018-03-04",
+    "delivery": "2018-03-05",
+    "price": 100.5,
+    "insurance": 400.10,
+    "state": "ACCEPTED"
+}
+```
+* PUT `/orders/{orderId}`
+  * update the order
+* DELETE `/orders/{orderId}`
+  * delete the order
