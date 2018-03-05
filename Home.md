@@ -1,4 +1,5 @@
 ## Introduction
+The project is simple billing software. The orders can have 3 states (ACCEPTED, DELIVERING, CLOSED). When the process of billing is started, it collects all closed and unbilled customer's orders and create the invoice. 
 
 For the purpose of example, on application start-up are two customers and seven orders created. 
 
