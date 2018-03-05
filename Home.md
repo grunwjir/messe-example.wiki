@@ -1,3 +1,7 @@
+## Introduction
+
+For the purpose of example, on application start-up are two customers and seven orders created. 
+
 
 ## API
 
